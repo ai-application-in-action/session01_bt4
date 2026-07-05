@@ -1,0 +1,3 @@
+chọn Prompt 2: Prompt này tuân thủ đúng nguyên tắc thiết kế khi cung cấp mục tiêu rõ ràng (chuyển sang Java Stream API), nêu rõ ràng buộc giải pháp (để code ngắn gọn, dễ bảo trì) và yêu cầu giải thích lý do tối ưu. Điều này giúp AI định hình chính xác phạm vi công việc cần làm mà không bị đoán mò ý định của người lập trình.
+
+Lý do Prompt 1 chưa tốt: Prompt này quá mơ hồ và chung chung khi chỉ yêu cầu chạy nhanh hơn mà không đưa ra bất kỳ bối cảnh kỹ thuật, công nghệ áp dụng hay tiêu chí đo lường cụ thể nào. Với các tập dữ liệu nhỏ, việc tối ưu hóa hiệu năng thuần túy là không đáng kể, dễ khiến AI trả về các giải pháp lan man hoặc không đi đúng vào mục đích thực tế của dự án.
